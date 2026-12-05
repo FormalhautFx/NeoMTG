@@ -26,7 +26,7 @@ for _, cmd in ipairs({"pulverize", "clearinv"}) do
 			})
 			command_overridden = true
 		else
-			minetest.log("info", "Privileges of command /" .. cmd .. " look modified, not overriding them.")
+			core.log("info", "Privileges of command /" .. cmd .. " look modified, not overriding them.")
 		end
 	end
 end
