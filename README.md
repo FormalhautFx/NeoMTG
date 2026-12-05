@@ -1,46 +1,111 @@
-# Minetest Game
+# NeoMTG
 
-[![ContentDB](https://content.luanti.org/packages/Minetest/minetest_game/shields/title/)](https://content.luanti.org/packages/Minetest/minetest_game/)
+**A Solid Foundation for Luanti Mods**
 
-Minetest Game (abbreviated MTG) is a simple and peaceful sandbox game, with no
-real goals or built-in enemy mobs.
+NeoMTG is an independent project based on Minetest Game (MTG), designed to provide a solid, modular, and reliable foundation for the Luanti modding ecosystem.
 
-While it provides a basic gameplay experience out of the box, it is best played
-with mods.
+Rather than focusing on creating an entirely new gameplay experience, NeoMTG aims to improve the underlying game structure and provide a well-organized environment for mod development and integration.
 
-Minetest Game is in perpetual maintenance-only mode, meaning it will not see new
-gameplay features or anything else that breaks compatibility (see
-[#2710](https://github.com/minetest/minetest_game/issues/2710)).
+The project focuses on code organization, modular architecture, improved assets, bug fixes, security improvements, and expanded compatibility with third-party mods.
+
+Its primary goal is to make Minetest Game a more dependable and extensible foundation for both players and mod developers.
+
+## Features and Goals
+
+- **Modular Architecture:** Organize gameplay systems into independent, maintainable components.
+- **Reliable Foundation:** Provide consistent and well-structured systems for third-party mods.
+- **Improved Compatibility:** Improve interoperability with popular mods and ecosystems, including Techage, Everness, and Ethereal.
+- **Code Refactoring:** Improve code organization, readability, and maintainability.
+- **Modernized Assets:** Introduce improved textures, models, sounds, and other game resources.
+- **Bug Fixes:** Address existing issues and improve overall stability.
+- **Security Improvements:** Review existing code and reduce potential security issues.
+- **Developer-Friendly Structure:** Make it easier to extend the game and develop mods on top of it.
+
+NeoMTG is an independent community project based on Minetest Game. It is not an official continuation of the original project.
+
+## Release Channels
+
+NeoMTG follows a stable-release development model rather than a single rolling-release model.
+
+The project maintains two main development channels:
+
+### Stable
+
+The Stable channel is the recommended version for regular gameplay and mod development.
+
+- Receives tested and approved changes.
+- Prioritizes reliability and compatibility.
+- Includes bug fixes and improvements considered ready for release.
+- Does not automatically receive every ongoing development change.
+
+Stable releases will be identified through version tags.
+
+### Nightly
+
+The Nightly channel contains the latest ongoing development.
+
+- Receives new features and code changes before Stable.
+- May include experimental features and incomplete implementations.
+- Can contain bugs or introduce breaking changes.
+- Is intended for testing and development rather than regular gameplay.
+
+Changes from Nightly may eventually be incorporated into Stable after testing and review.
 
 ## Installation
 
 ### ContentDB
 
-* Content > Browse Online Content
-* Search for "[Minetest Game](https://content.luanti.org/packages/Minetest/minetest_game/)"
-* Click Install
+Once published on ContentDB:
+
+- Content > Browse Online Content
+- Search for "NeoMTG".
+- Click Install.
+
+The Stable channel is intended to be the recommended ContentDB release.
 
 ### Manually
 
-- Unzip the archive, rename the folder to `minetest_game` and
-place it in `.../minetest/games/`
+Download and extract the repository archive, rename the extracted folder to `neomtg`, and place it inside your Luanti games directory.
 
-- GNU/Linux: If you use a system-wide installation place it in `~/.minetest/games/`.
+On GNU/Linux, the user-specific game directory is typically located in:
 
-The Luanti engine can be found at [GitHub](https://github.com/minetest/minetest).
+`~/.minetest/games/`
+
+The exact location may vary depending on your Luanti installation.
+
+### Using Git
+
+To clone the Stable channel:
+
+```bash
+git clone --branch stable <repository-url> neomtg
+```
+
+To clone the Nightly channel:
+
+```bash
+git clone --branch nightly <repository-url> neomtg
+```
+
+To update an existing installation, enter the repository directory and run:
+
+```bash
+git pull
+```
+
+Make sure you are on the intended branch before updating.
+
+The Luanti engine can be found at [GitHub](https://github.com/luanti-org/luanti).
 
 For further information or help, see: [Installing Mods](https://wiki.luanti.org/Installing_Mods).
 
 ## Compatibility
 
-As of January 2024 Minetest Game follows a **rolling release** model with new changes being automatically
-published on ContentDB every day.
+NeoMTG is developed for the Luanti engine.
 
-There are no stable releases or tags, all existing ones are considered legacy.
+The project aims to maintain compatibility with stable engine releases while improving interoperability with third-party mods.
 
-Minetest Game is always compatible to the latest stable release of the engine.
-Older releases may be supported too depending on circumstances.
+Compatibility with individual mods may vary depending on their requirements and the APIs they use.
 
-## Licensing
+Supported engine versions and known compatibility information will be documented as development progresses.
 
-See `LICENSE.txt`
